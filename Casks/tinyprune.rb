@@ -1,6 +1,6 @@
 cask "tinyprune" do
-  version "0.2.3"
-  sha256 "b6e9fad585545129c0967bbb58df54d9c480069ae3b2b6f16bf80652694ede41"
+  version "0.2.4"
+  sha256 "0e3c26092db7e868825ab5eba960ea71f0978e66d2a24ba11594db3d1a8308e1"
 
   url "https://github.com/navig-me/tinyprune/releases/download/v0.2.3/TinyPrune-0.2.3-homebrew.dmg"
   name "TinyPrune"
