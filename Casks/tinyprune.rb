@@ -2,7 +2,7 @@ cask "tinyprune" do
   version "0.2.4"
   sha256 "0e3c26092db7e868825ab5eba960ea71f0978e66d2a24ba11594db3d1a8308e1"
 
-  url "https://github.com/navig-me/tinyprune/releases/download/v0.2.3/TinyPrune-0.2.3-homebrew.dmg"
+  url "https://github.com/navig-me/tinyprune/releases/download/v0.2.4/TinyPrune-0.2.4-homebrew.dmg"
   name "TinyPrune"
   desc "Local-first lifecycle-rule tool"
   homepage "https://tinyprune.com/"
